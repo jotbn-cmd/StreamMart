@@ -1,0 +1,13 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+*.suo
+*.user
+.idea/
+
+# Logs & temp
+*.log
+npm-debug.log*
